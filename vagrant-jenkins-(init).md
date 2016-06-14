@@ -1,6 +1,9 @@
 https://github.com/git-for-windows/git/releases/download/v2.8.4.windows.1/Git-2.8.4-64-bit.exe
 => SSH client를 위해 필요하다.
 
+https://atlas.hashicorp.com/ubuntu/boxes/trusty64/versions/14.04/providers/virtualbox.box
+vagrant box add ubuntu/trusty64 virtualbox.box
+
 vagrant init ubuntu/trusty64
 vagrant up
 vagrant ssh
