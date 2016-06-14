@@ -4,6 +4,9 @@ https://github.com/git-for-windows/git/releases/download/v2.8.4.windows.1/Git-2.
 https://atlas.hashicorp.com/ubuntu/boxes/trusty64/versions/14.04/providers/virtualbox.box
 vagrant box add ubuntu/trusty64 virtualbox.box
 
+C:\Users\*\.vagrant.d\boxes\ubuntu-VAGRANTSLASH-trusty64
+=> 이거 복사해서 붙여넣어도 된다.
+
 vagrant init ubuntu/trusty64
 vagrant up
 vagrant ssh
